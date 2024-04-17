@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "788279258614",
+    "firebase_url": "https://techcase-cd844-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "techcase-cd844",
+    "storage_bucket": "techcase-cd844.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788279258614:android:7dd4e579683e6fd01debd7",
+        "android_client_info": {
+          "package_name": "com.example.tech2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfmHZm5tRdjECJUKNU4Ppk3ywOBEHyCtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

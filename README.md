@@ -1,11 +1,8 @@
 # Phone High Toss game
 
-Phone High Toss Game is a simple mobile application built with Flutter that allows players to compete by throwing their phones into the air to measure altitude using the device's sensors.
-
 ## Description
 
-Phone High Toss Game is an interactive mobile application where users can participate in a fun and competitive game. By utilizing the phone's accelerometer, players can measure altitude as they throw their phones into the air. The app determines the winner based on the highest altitude reached during the game session. Once the game ends, the app automatically deletes the game data to maintain privacy and cleanliness.
-
+Phone High Toss Game is an interactive mobile application where users can participate in a fun and competitive game. By utilizing the phone's accelerometer, players can measure altitude as they throw their phones into the air. The app determines the winner based on the highest altitude reached during the game session.
 ## Getting Started
 
 To run the Phone High Toss Game on your device, follow these steps:

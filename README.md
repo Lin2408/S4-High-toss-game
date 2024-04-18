@@ -24,14 +24,14 @@ To run the Phone High Toss Game on your device, follow these steps:
 
 ## How to Contribute
 
-1. Clone the repository: `$ git clone https://github.com/your_username/phone_altitude_game.git`
+1. Clone the repository: `$ git clone https://git.fhict.nl/I475927/s4-high.git`
 2. Create a new branch: `$ git checkout -b name_for_new_branch`
 3. Make your changes and test thoroughly.
 4. Submit a Pull Request with a comprehensive description of your changes.
 
 ## Support
 
-For support, inquiries, or feedback, please contact me via email at xxx. I welcome any suggestions or contributions to improve the app!
+For support, inquiries, or feedback, please contact me via email at 475927@student.fontys.nl. I welcome any suggestions or contributions to improve the app!
 
 ## Project Status
 

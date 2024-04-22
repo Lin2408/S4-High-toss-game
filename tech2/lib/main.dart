@@ -46,7 +46,7 @@ class _JoinGamePageState extends State<JoinGamePage> {
   void initState() {
     super.initState();
     FirebaseDatabase database = FirebaseDatabase.instance;
-    _playersRef = database.ref().child('players555');
+    _playersRef = database.ref().child('players1');
     _playersRef.onChildAdded.listen((event) {
       setState(() {
         playersJoined++;

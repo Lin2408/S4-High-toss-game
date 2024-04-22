@@ -17,7 +17,6 @@ To run the Phone High Toss Game on your device, follow these steps:
 - Launch the app and join an existing game or start a new one.
 - Follow the on-screen instructions to compete in the game.
 - The app will automatically determine the winner once the game ends.
-- After a brief delay, the game data will be deleted, and you will return to the home screen.
 
 ## How to Contribute
 

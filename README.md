@@ -1,35 +1,70 @@
-# Phone High Toss game
+# S4-High-toss-game
 
-## Description
+## Overview
+Phone Altitude Game is an **individual university Flutter project** that implements a multiplayer mobile game where two players compete by tossing their phones and comparing the maximum altitude reached.
 
-Phone High Toss Game is an interactive mobile application where users can participate in a fun and competitive game. By utilizing the phone's accelerometer, players can measure altitude as they throw their phones into the air. The app determines the winner based on the highest altitude reached during the game session.
-## Getting Started
+The app uses the device's **accelerometer sensor** to track motion and calculate altitude-related values, while **Firebase Realtime Database** is used to synchronize player state and results in real time.
 
-To run the Phone High Toss Game on your device, follow these steps:
+## Project Type
+- **Individual university project**
+- Focus: Flutter mobile development, sensor data handling, and real-time multiplayer synchronization
 
-1. Clone this repository.
-2. Ensure you have Flutter installed on your machine.
-3. Run `flutter pub get` to install dependencies.
-4. Connect your device and run `flutter run` in the project directory.
+## Main Features
+- **Join game lobby** and wait for another player
+- **Real-time matchmaking** (game starts when 2 players are connected)
+- **Accelerometer-based tracking** using device sensors
+- **Altitude calculation** from motion/sensor data
+- **Countdown timer** before winner evaluation
+- **Winner determination** by comparing both players’ maximum altitude values
+- **Firebase real-time synchronization** for shared game state and updates
 
-## Usage
+## Tech Stack
+- **Flutter** (Dart)
+- **Firebase Core**
+- **Firebase Realtime Database**
+- **sensors_plus** (accelerometer access)
+- **Material Design UI**
 
-- Launch the app and join an existing game or start a new one.
-- Follow the on-screen instructions to compete in the game.
-- The app will automatically determine the winner once the game ends.
 
-## How to Contribute
+## Project Structure
+This project uses a **simple/single-file architecture** for the main gameplay logic:
 
-1. Clone the repository: `$ git clone https://git.fhict.nl/I475927/s4-high.git`
-2. Create a new branch: `$ git checkout -b name_for_new_branch`
-3. Make your changes and test thoroughly.
-4. Submit a Pull Request with a comprehensive description of your changes.
+- `main.dart`
+  - `JoinGamePage`
+  - `GamePage`
+  - game state logic
+  - Firebase synchronization
+  - sensor handling / altitude updates
 
-## Support
+Additional files:
+- `firebase_options.dart` (FlutterFire-generated config)
+- platform folders (`android`, `ios`, `web`, etc.)
 
-For support, inquiries, or feedback, please contact me via email at 475927@student.fontys.nl. I welcome any suggestions or contributions to improve the app!
+## Real-Time Database (Firebase)
+The app uses **Firebase Realtime Database** for multiplayer synchronization.
 
-## Project Status
+Typical usage in this project:
+- player join status
+- player altitude updates
+- listeners for join events and live data changes
 
-The project is currently finished, but I am open to adding new features or enhancements based on user feedback and requirements. Feel free to reach out with any ideas or suggestions.
 
+## How It Works (Game Flow)
+1. Player joins the lobby
+2. App waits for a second player
+3. Game starts when two players are present
+4. Sensor data is tracked during gameplay
+5. Maximum altitude values are compared
+6. Winner is displayed after countdown/result evaluation
+
+## How to Run (Please Verify Local Setup)
+
+### Prerequisites
+- Flutter SDK
+- Dart SDK
+- A configured Firebase project
+- Android device/emulator (recommended for sensor testing)
+
+### Install dependencies
+```bash
+flutter pub get
